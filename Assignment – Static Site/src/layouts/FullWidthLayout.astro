@@ -1,0 +1,21 @@
+---
+import Navbar from '../components/Navbar.astro';
+---
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Street Photography</title>
+  </head>
+  <body class="bg-gray-100 text-gray-900 flex flex-col min-h-screen">
+    <Navbar />
+    <main class="w-full px-0 py-8 flex-1">
+      <slot />
+    </main>
+    <footer class="bg-gray-900 text-gray-200 py-6 mt-auto">
+      <div class="text-center text-sm">
+        &copy; {new Date().getFullYear()} Street Photography by Alex.
+      </div>
+    </footer>
+  </body>
+</html>

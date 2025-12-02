@@ -1,0 +1,30 @@
+---
+import FullWidthLayout from '../layouts/FullWidthLayout.astro';
+---
+<FullWidthLayout>
+  <section class="max-w-xl mx-auto py-10">
+    <h2 class="text-3xl font-bold mb-4 text-center">Contact Alex</h2>
+    <p class="text-center text-gray-600 mb-8">Got questions, collaboration ideas, or just want to say hi? Reach out below!</p>
+    <form class="bg-white p-8 rounded shadow space-y-6">
+      <div>
+        <label class="block mb-2 font-medium" for="name">Name</label>
+        <input type="text" id="name" name="name" required 
+          class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-gray-800" />
+      </div>
+      <div>
+        <label class="block mb-2 font-medium" for="email">Email</label>
+        <input type="email" id="email" name="email" required 
+          class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-gray-800" />
+      </div>
+      <div>
+        <label class="block mb-2 font-medium" for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required
+          class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-gray-800"></textarea>
+      </div>
+      <button type="submit"
+        class="w-full bg-gray-900 text-gray-100 py-3 rounded font-semibold hover:bg-gray-700 transition">
+        Send Message
+      </button>
+    </form>
+  </section>
+</FullWidthLayout>

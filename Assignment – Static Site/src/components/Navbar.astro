@@ -1,0 +1,42 @@
+---
+const links = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
+  { href: '/gallery', label: 'Gallery' },
+  { href: '/journal', label: 'Journal' },
+  { href: '/contact', label: 'Contact' },
+];
+---
+<nav class="bg-gray-900 text-gray-100">
+  <div class="container mx-auto px-4 flex justify-between items-center py-4">
+    <div class="font-bold text-xl tracking-wide">Street Photography</div>
+    <button id="menu-btn" class="md:hidden block focus:outline-none" aria-label="Open Navigation">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+    <ul class="hidden md:flex space-x-6 font-medium" id="nav-links">
+      {links.map(link => (
+        <li>
+          <a href={link.href} class="hover:text-gray-300 transition">{link.label}</a>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <!-- Mobile Menu -->
+  <ul class="md:hidden bg-gray-800 px-4 py-2 font-medium hidden" id="mobile-menu">
+    {links.map(link => (
+      <li>
+        <a href={link.href} class="block py-2 hover:text-gray-300">{link.label}</a>
+      </li>
+    ))}
+  </ul>
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn?.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</nav>

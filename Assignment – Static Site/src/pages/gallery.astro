@@ -1,0 +1,25 @@
+---
+import FullWidthLayout from '../layouts/FullWidthLayout.astro';
+---
+<FullWidthLayout>
+  <section class="w-full py-10">
+    <h2 class="text-3xl font-bold mb-4 text-center">Photo Gallery</h2>
+    <p class="text-center text-gray-600 mb-8">A collection of candid city moments and urban scenes.</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-4">
+      {[
+        "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=600&q=80",
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600&q=80",
+        "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&q=80",
+        "https://images.unsplash.com/photo-1454023492550-5696f8ff10e1?w=600&q=80",
+        "https://images.unsplash.com/photo-1464983953574-0892a716854b?w=600&q=80",
+        "https://images.unsplash.com/photo-1508672019048-805c876b67e2?w=600&q=80",
+        "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80",
+        "https://images.unsplash.com/photo-1482062364825-616fd23b8fc1?w=600&q=80"
+      ].map(url => (
+        <div class="aspect-square bg-gray-200 rounded-lg flex items-center justify-center object-cover overflow-hidden">
+          <img src={url} alt="Street Photo" class="w-full h-full object-cover transition-transform hover:scale-105" />
+        </div>
+      ))}
+    </div>
+  </section>
+</FullWidthLayout>
